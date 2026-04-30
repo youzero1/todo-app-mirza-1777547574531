@@ -1,0 +1,50 @@
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filters {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.filterBtn {
+  padding: 0.3rem 0.85rem;
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-md);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-secondary);
+  background: transparent;
+  transition: all 0.15s;
+}
+
+.filterBtn:hover {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+.filterBtn.active {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background-color: #eef2ff;
+}
+
+.clearBtn {
+  font-size: 0.8rem;
+  color: var(--color-error);
+  background: transparent;
+  border: none;
+  padding: 0.3rem 0.5rem;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.15s;
+}
+
+.clearBtn:hover {
+  background-color: #fee2e2;
+}
